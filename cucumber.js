@@ -23,9 +23,12 @@ module.exports = {
     dryRun: false,
 
     format: [
-      "progress",
-      "json:reports/cucumber.json",
-      "html:reports/cucumber-report.html"
-    ]
+  "progress",
+  "json:reports/cucumber.json",
+  "@cucumber/pretty-formatter",
+  "allure-cucumberjs/reporter"
+]
+
+
   }
 };
